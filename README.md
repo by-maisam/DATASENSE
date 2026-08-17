@@ -59,10 +59,4 @@ Run `python search.py` to see the actual top matches from your dataset —
 paste three example Q&A pairs here for the submission transcript once you
 have real output.
 
-## Definition of done
 
-- [ ] CSV loads into SQLite using parameterized queries only
-- [ ] Model trains, is evaluated with 2+ metrics, saves/reloads via joblib
-- [ ] Semantic search returns relevant rows for a plain-language query
-- [ ] All data access goes through `MovieRepository`
-- [ ] Any result can be exported to JSON via the CLI
